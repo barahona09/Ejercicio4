@@ -1,0 +1,14 @@
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\bin\Debug\net9.0\EjercicioMetodos.exe
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\bin\Debug\net9.0\EjercicioMetodos.deps.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\bin\Debug\net9.0\EjercicioMetodos.runtimeconfig.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\bin\Debug\net9.0\EjercicioMetodos.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\bin\Debug\net9.0\EjercicioMetodos.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.AssemblyInfoInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.AssemblyInfo.cs
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.csproj.CoreCompileInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\refint\EjercicioMetodos.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\EjercicioMetodos.genruntimeconfig.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\ejercicios en clase\EjercicioMetodos\obj\Debug\net9.0\ref\EjercicioMetodos.dll
